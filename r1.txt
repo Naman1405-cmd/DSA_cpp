@@ -1,0 +1,3 @@
+I am gonna be learning data structures from freecode camp lectures.
+The first topic is gonna be abstract data types and how they are implemented.
+Thanks
